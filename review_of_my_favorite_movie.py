@@ -1,0 +1,1 @@
+print("My favorite movie is Mulan because I like the plot and the animation of the movie!!")
